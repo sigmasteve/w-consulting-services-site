@@ -13,7 +13,7 @@
 :root {
   --b1: #D9E2FF;   /* pale blue: body text on dark, light section background */
   --b2: #3D5DD0;   /* bright blue: buttons, active marks */
-  --b3: #101CAE;   /* mid blue: borders, promo bar, inner cards */
+  --b3: #101CAE;   /* mid blue: borders, inner cards */
   --b4: #010874;   /* deep blue: alternate sections, cards */
   --b5: #020441;   /* darkest: page background */
   --g1: #F2B135;   /* gold */
@@ -119,14 +119,6 @@ p { margin: 0 0 1em; }
 .nav-links .btn:hover { color: var(--b5); }
 .nav-toggle { display: none; background: none; border: 0; padding: 8px; cursor: pointer; }
 .nav-toggle span { display: block; width: 24px; height: 2px; background: var(--b1); margin: 5px 0; transition: transform 0.2s, opacity 0.2s; }
-
-/* Promo bar */
-.promo { background: var(--b3); color: var(--white); }
-.promo .container { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
-.promo strong { font-weight: 800; color: var(--g1); letter-spacing: 0.02em; }
-.promo span { font-size: 0.95rem; }
-.promo .btn { background: var(--b1); color: var(--b5); border-color: var(--b1); padding: 0.5rem 1rem; font-size: 0.9rem; white-space: nowrap; }
-.promo .btn:hover, .promo .btn:active, .promo .btn:focus-visible { background: var(--g1); border-color: var(--g1); color: var(--b5); }
 
 /* Hero */
 .hero { padding: 88px 0 72px; background: var(--b5); position: relative; overflow: hidden; }
